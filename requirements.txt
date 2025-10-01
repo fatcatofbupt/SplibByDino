@@ -1,0 +1,9 @@
+modelscope==1.15.0
+supervision==0.6.0
+aiofiles
+addict
+simplejson
+sortedcontainers
+timm
+pyrootutils
+aiohttp
